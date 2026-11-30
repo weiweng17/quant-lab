@@ -1,39 +1,22 @@
 {
- "ts": "2026-11-30 19:26",
- "phase": "收盘定稿",
+ "ts": "2026-12-01 04:31",
+ "phase": "盘前",
  "picks": [
   {
-   "secid": "0.000889",
-   "code": "000889",
-   "name": "中嘉博创",
+   "secid": "1.603220",
+   "code": "603220",
+   "name": "中贝通信",
    "sector": "通信工程及服务",
-   "price": 4.73,
-   "prevClose": 4.3,
-   "chg": 0.1,
-   "stop": 3.73,
-   "target": 5.15,
+   "price": 16.78,
+   "prevClose": 16.78,
+   "chg": 0.0,
+   "stop": 14.5,
+   "target": 20.2,
    "signals": [
     "小时MA5>MA20",
     "小时MACD多头"
    ],
-   "volRatio": 0.01,
-   "warn": []
-  },
-  {
-   "secid": "1.600814",
-   "code": "600814",
-   "name": "杭州解百",
-   "sector": "百货",
-   "price": 10.05,
-   "prevClose": 9.53,
-   "chg": 0.0546,
-   "stop": 8.31,
-   "target": 11.36,
-   "signals": [
-    "小时MA5>MA20",
-    "小时MACD多头"
-   ],
-   "volRatio": 0.81,
+   "volRatio": 0.08,
    "warn": []
   },
   {
@@ -42,15 +25,116 @@
    "name": "莲花控股",
    "sector": "调味发酵品Ⅲ",
    "price": 10.57,
-   "prevClose": 9.61,
-   "chg": 0.0999,
-   "stop": 8.29,
-   "target": 11.59,
+   "prevClose": 10.57,
+   "chg": 0.0,
+   "stop": 9.15,
+   "target": 12.7,
    "signals": [
     "小时MA5>MA20",
     "小时MACD多头"
    ],
    "volRatio": 0.67,
+   "warn": []
+  },
+  {
+   "secid": "1.603236",
+   "code": "603236",
+   "name": "移远通信",
+   "sector": "通信终端及配件",
+   "price": 94.22,
+   "prevClose": 94.22,
+   "chg": 0.0,
+   "stop": 82.3,
+   "target": 112.1,
+   "signals": [
+    "小时MA5>MA20",
+    "小时MACD多头"
+   ],
+   "volRatio": 0.02,
+   "warn": []
+  },
+  {
+   "secid": "0.002966",
+   "code": "002966",
+   "name": "苏州银行",
+   "sector": "城商行Ⅲ",
+   "price": 9.66,
+   "prevClose": 9.66,
+   "chg": 0.0,
+   "stop": 9.04,
+   "target": 10.59,
+   "signals": [
+    "放量"
+   ],
+   "volRatio": 1.69,
+   "warn": []
+  },
+  {
+   "secid": "0.000889",
+   "code": "000889",
+   "name": "中嘉博创",
+   "sector": "通信工程及服务",
+   "price": 4.73,
+   "prevClose": 4.73,
+   "chg": 0.0,
+   "stop": 4.11,
+   "target": 5.66,
+   "signals": [
+    "小时MA5>MA20",
+    "小时MACD多头"
+   ],
+   "volRatio": 0.01,
+   "warn": []
+  },
+  {
+   "secid": "1.603206",
+   "code": "603206",
+   "name": "嘉环科技",
+   "sector": "通信工程及服务",
+   "price": 16.62,
+   "prevClose": 16.62,
+   "chg": 0.0,
+   "stop": 14.13,
+   "target": 20.36,
+   "signals": [
+    "小时MA5>MA20",
+    "小时MACD多头"
+   ],
+   "volRatio": 0.67,
+   "warn": []
+  },
+  {
+   "secid": "1.603118",
+   "code": "603118",
+   "name": "共进股份",
+   "sector": "通信终端及配件",
+   "price": 14.68,
+   "prevClose": 14.68,
+   "chg": 0.0,
+   "stop": 12.48,
+   "target": 17.98,
+   "signals": [
+    "小时MA5>MA20",
+    "小时MACD多头"
+   ],
+   "volRatio": 0.95,
+   "warn": []
+  },
+  {
+   "secid": "0.300628",
+   "code": "300628",
+   "name": "亿联网络",
+   "sector": "通信终端及配件",
+   "price": 44.32,
+   "prevClose": 44.32,
+   "chg": 0.0,
+   "stop": 41.07,
+   "target": 49.2,
+   "signals": [
+    "小时MA5>MA20",
+    "小时MACD多头"
+   ],
+   "volRatio": 1.21,
    "warn": []
   }
  ],
@@ -59,7 +143,7 @@
    "secid": "1.000001",
    "name": "上证指数",
    "price": 3674.49,
-   "chg": 0.0189,
+   "chg": 0.0,
    "signals": [
     "小时MA5>MA20",
     "小时MACD多头"
@@ -69,7 +153,7 @@
    "secid": "0.399001",
    "name": "深证成指",
    "price": 11153.74,
-   "chg": 0.0314,
+   "chg": 0.0,
    "signals": [
     "小时MA5>MA20",
     "小时MACD多头"
@@ -79,7 +163,7 @@
    "secid": "0.399006",
    "name": "创业板指",
    "price": 2542.18,
-   "chg": 0.0402,
+   "chg": 0.0,
    "signals": [
     "小时MA5>MA20",
     "小时MACD多头"
