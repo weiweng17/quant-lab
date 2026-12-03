@@ -1,7 +1,90 @@
 {
- "ts": "2026-12-02 13:00",
- "phase": "盘中快照",
- "picks": [],
- "indices": [],
+ "ts": "2026-12-03 08:16",
+ "phase": "盘前",
+ "picks": [
+  {
+   "secid": "1.603220",
+   "code": "603220",
+   "name": "中贝通信",
+   "sector": "通信工程及服务",
+   "price": 17.39,
+   "prevClose": 17.39,
+   "chg": 0.0,
+   "stop": 15.04,
+   "target": 21.06,
+   "signals": [
+    "小时MA5>MA20",
+    "小时MACD多头"
+   ],
+   "volRatio": 1.02,
+   "warn": []
+  },
+  {
+   "secid": "1.603118",
+   "code": "603118",
+   "name": "共进股份",
+   "sector": "通信终端及配件",
+   "price": 14.98,
+   "prevClose": 14.98,
+   "chg": 0.0,
+   "stop": 12.96,
+   "target": 18.68,
+   "signals": [
+    "小时MA5>MA20",
+    "小时MACD多头"
+   ],
+   "volRatio": 0.54,
+   "warn": []
+  },
+  {
+   "secid": "1.603206",
+   "code": "603206",
+   "name": "嘉环科技",
+   "sector": "通信工程及服务",
+   "price": 16.79,
+   "prevClose": 16.79,
+   "chg": 0.0,
+   "stop": 14.27,
+   "target": 20.57,
+   "signals": [
+    "小时MA5>MA20",
+    "小时MACD多头"
+   ],
+   "volRatio": 0.04,
+   "warn": []
+  }
+ ],
+ "indices": [
+  {
+   "secid": "1.000001",
+   "name": "上证指数",
+   "price": 3667.76,
+   "chg": 0.0,
+   "signals": [
+    "小时MA5>MA20",
+    "小时MACD多头"
+   ]
+  },
+  {
+   "secid": "0.399001",
+   "name": "深证成指",
+   "price": 11062.43,
+   "chg": 0.0,
+   "signals": [
+    "小时MA5>MA20",
+    "小时MACD多头"
+   ]
+  },
+  {
+   "secid": "0.399006",
+   "name": "创业板指",
+   "price": 2484.3,
+   "chg": 0.0,
+   "signals": [
+    "小时MA5>MA20",
+    "小时MACD多头"
+   ]
+  }
+ ],
  "note": "盘中数据基于60分钟K线, 仅供参考; 最终信号以收盘后日线定稿为准"
 }
