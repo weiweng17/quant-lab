@@ -1,21 +1,19 @@
 {
- "ts": "2026-12-04 11:03",
- "phase": "午间休市",
+ "ts": "2026-12-04 21:45",
+ "phase": "收盘定稿",
  "picks": [
   {
    "secid": "1.603220",
    "code": "603220",
    "name": "中贝通信",
    "sector": "通信工程及服务",
-   "price": 16.51,
+   "price": 16.3,
    "prevClose": 17.08,
-   "chg": -0.0334,
+   "chg": -0.0457,
    "stop": 14.59,
    "target": 20.81,
-   "signals": [
-    "小时MA5>MA20"
-   ],
-   "volRatio": 0.8,
+   "signals": [],
+   "volRatio": 0.58,
    "warn": []
   },
   {
@@ -23,13 +21,13 @@
    "code": "603236",
    "name": "移远通信",
    "sector": "通信终端及配件",
-   "price": 87.01,
+   "price": 85.12,
    "prevClose": 86.78,
-   "chg": 0.0027,
+   "chg": -0.0191,
    "stop": 74.68,
    "target": 104.93,
    "signals": [],
-   "volRatio": 0.7,
+   "volRatio": 0.6,
    "warn": []
   },
   {
@@ -37,16 +35,15 @@
    "code": "603206",
    "name": "嘉环科技",
    "sector": "通信工程及服务",
-   "price": 16.92,
+   "price": 16.62,
    "prevClose": 18.47,
-   "chg": -0.0839,
+   "chg": -0.1002,
    "stop": 15.7,
    "target": 22.62,
    "signals": [
-    "小时MA5>MA20",
-    "小时MACD多头"
+    "小时MA5>MA20"
    ],
-   "volRatio": 0.85,
+   "volRatio": 0.61,
    "warn": []
   },
   {
@@ -54,16 +51,16 @@
    "code": "300310",
    "name": "宜通世纪",
    "sector": "通信工程及服务",
-   "price": 4.86,
+   "price": 5.02,
    "prevClose": 5.22,
-   "chg": -0.069,
+   "chg": -0.0383,
    "stop": 4.45,
    "target": 6.37,
    "signals": [
     "小时MA5>MA20",
     "小时MACD多头"
    ],
-   "volRatio": 0.76,
+   "volRatio": 0.86,
    "warn": []
   },
   {
@@ -71,15 +68,13 @@
    "code": "002929",
    "name": "润建股份",
    "sector": "通信工程及服务",
-   "price": 53.19,
+   "price": 51.25,
    "prevClose": 54.74,
-   "chg": -0.0283,
+   "chg": -0.0638,
    "stop": 46.53,
    "target": 67.06,
-   "signals": [
-    "小时死叉"
-   ],
-   "volRatio": 0.52,
+   "signals": [],
+   "volRatio": 0.61,
    "warn": []
   }
  ],
@@ -87,29 +82,23 @@
   {
    "secid": "1.000001",
    "name": "上证指数",
-   "price": 3631.91,
-   "chg": -0.0088,
-   "signals": [
-    "小时MA5>MA20"
-   ]
+   "price": 3618.69,
+   "chg": -0.0124,
+   "signals": []
   },
   {
    "secid": "0.399001",
    "name": "深证成指",
-   "price": 10901.22,
-   "chg": -0.0121,
-   "signals": [
-    "小时MA5>MA20"
-   ]
+   "price": 10701.06,
+   "chg": -0.0303,
+   "signals": []
   },
   {
    "secid": "0.399006",
    "name": "创业板指",
-   "price": 2430.3,
-   "chg": -0.0139,
-   "signals": [
-    "小时死叉"
-   ]
+   "price": 2354.09,
+   "chg": -0.0448,
+   "signals": []
   }
  ],
  "note": "盘中数据基于60分钟K线, 仅供参考; 最终信号以收盘后日线定稿为准"
