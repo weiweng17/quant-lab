@@ -1,7 +1,116 @@
 {
- "ts": "2026-12-03 17:29",
- "phase": "收盘定稿",
- "picks": [],
- "indices": [],
+ "ts": "2026-12-04 11:03",
+ "phase": "午间休市",
+ "picks": [
+  {
+   "secid": "1.603220",
+   "code": "603220",
+   "name": "中贝通信",
+   "sector": "通信工程及服务",
+   "price": 16.51,
+   "prevClose": 17.08,
+   "chg": -0.0334,
+   "stop": 14.59,
+   "target": 20.81,
+   "signals": [
+    "小时MA5>MA20"
+   ],
+   "volRatio": 0.8,
+   "warn": []
+  },
+  {
+   "secid": "1.603236",
+   "code": "603236",
+   "name": "移远通信",
+   "sector": "通信终端及配件",
+   "price": 87.01,
+   "prevClose": 86.78,
+   "chg": 0.0027,
+   "stop": 74.68,
+   "target": 104.93,
+   "signals": [],
+   "volRatio": 0.7,
+   "warn": []
+  },
+  {
+   "secid": "1.603206",
+   "code": "603206",
+   "name": "嘉环科技",
+   "sector": "通信工程及服务",
+   "price": 16.92,
+   "prevClose": 18.47,
+   "chg": -0.0839,
+   "stop": 15.7,
+   "target": 22.62,
+   "signals": [
+    "小时MA5>MA20",
+    "小时MACD多头"
+   ],
+   "volRatio": 0.85,
+   "warn": []
+  },
+  {
+   "secid": "0.300310",
+   "code": "300310",
+   "name": "宜通世纪",
+   "sector": "通信工程及服务",
+   "price": 4.86,
+   "prevClose": 5.22,
+   "chg": -0.069,
+   "stop": 4.45,
+   "target": 6.37,
+   "signals": [
+    "小时MA5>MA20",
+    "小时MACD多头"
+   ],
+   "volRatio": 0.76,
+   "warn": []
+  },
+  {
+   "secid": "0.002929",
+   "code": "002929",
+   "name": "润建股份",
+   "sector": "通信工程及服务",
+   "price": 53.19,
+   "prevClose": 54.74,
+   "chg": -0.0283,
+   "stop": 46.53,
+   "target": 67.06,
+   "signals": [
+    "小时死叉"
+   ],
+   "volRatio": 0.52,
+   "warn": []
+  }
+ ],
+ "indices": [
+  {
+   "secid": "1.000001",
+   "name": "上证指数",
+   "price": 3631.91,
+   "chg": -0.0088,
+   "signals": [
+    "小时MA5>MA20"
+   ]
+  },
+  {
+   "secid": "0.399001",
+   "name": "深证成指",
+   "price": 10901.22,
+   "chg": -0.0121,
+   "signals": [
+    "小时MA5>MA20"
+   ]
+  },
+  {
+   "secid": "0.399006",
+   "name": "创业板指",
+   "price": 2430.3,
+   "chg": -0.0139,
+   "signals": [
+    "小时死叉"
+   ]
+  }
+ ],
  "note": "盘中数据基于60分钟K线, 仅供参考; 最终信号以收盘后日线定稿为准"
 }
