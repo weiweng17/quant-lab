@@ -1,22 +1,22 @@
 {
- "ts": "2026-12-09 03:47",
- "phase": "盘前",
+ "ts": "2026-12-09 22:40",
+ "phase": "收盘定稿",
  "picks": [
   {
    "secid": "0.000858",
    "code": "000858",
    "name": "五 粮 液",
    "sector": "白酒Ⅲ",
-   "price": 76.59,
+   "price": 77.0,
    "prevClose": 76.59,
-   "chg": 0.0,
+   "chg": 0.0054,
    "stop": 73.2,
    "target": 81.68,
    "signals": [
     "小时MA5>MA20",
     "小时MACD多头"
    ],
-   "volRatio": 0.83,
+   "volRatio": 0.6,
    "warn": []
   },
   {
@@ -24,26 +24,28 @@
    "code": "002507",
    "name": "涪陵榨菜",
    "sector": "调味发酵品Ⅲ",
-   "price": 12.03,
+   "price": 11.76,
    "prevClose": 12.03,
-   "chg": 0.0,
+   "chg": -0.0224,
    "stop": 11.52,
    "target": 12.79,
    "signals": [
     "小时MA5>MA20",
-    "小时MACD多头"
+    "MACD小时死叉"
    ],
-   "volRatio": 1.18,
-   "warn": []
+   "volRatio": 0.6,
+   "warn": [
+    "接近止损(2.1%)"
+   ]
   },
   {
    "secid": "1.603236",
    "code": "603236",
    "name": "移远通信",
    "sector": "通信终端及配件",
-   "price": 87.37,
+   "price": 80.4,
    "prevClose": 87.37,
-   "chg": 0.0,
+   "chg": -0.0798,
    "stop": 74.26,
    "target": 107.03,
    "signals": [],
@@ -55,16 +57,16 @@
    "code": "600872",
    "name": "中炬高新",
    "sector": "调味发酵品Ⅲ",
-   "price": 20.2,
+   "price": 19.97,
    "prevClose": 20.2,
-   "chg": 0.0,
+   "chg": -0.0114,
    "stop": 19.1,
    "target": 21.85,
    "signals": [
     "小时MA5>MA20",
     "小时MACD多头"
    ],
-   "volRatio": 1.07,
+   "volRatio": 0.61,
    "warn": []
   },
   {
@@ -72,16 +74,16 @@
    "code": "000568",
    "name": "泸州老窖",
    "sector": "白酒Ⅲ",
-   "price": 87.83,
+   "price": 88.25,
    "prevClose": 87.83,
-   "chg": 0.0,
+   "chg": 0.0048,
    "stop": 82.07,
    "target": 96.47,
    "signals": [
     "小时MA5>MA20",
-    "小时MACD多头"
+    "MACD小时死叉"
    ],
-   "volRatio": 0.89,
+   "volRatio": 0.3,
    "warn": []
   },
   {
@@ -89,16 +91,15 @@
    "code": "000596",
    "name": "古井贡酒",
    "sector": "白酒Ⅲ",
-   "price": 115.5,
+   "price": 114.21,
    "prevClose": 115.5,
-   "chg": 0.0,
+   "chg": -0.0112,
    "stop": 103.31,
    "target": 133.78,
    "signals": [
-    "小时MA5>MA20",
-    "小时MACD多头"
+    "小时MA5>MA20"
    ],
-   "volRatio": 0.59,
+   "volRatio": 0.57,
    "warn": []
   },
   {
@@ -106,16 +107,15 @@
    "code": "603369",
    "name": "今世缘",
    "sector": "白酒Ⅲ",
-   "price": 35.2,
+   "price": 34.26,
    "prevClose": 35.2,
-   "chg": 0.0,
+   "chg": -0.0267,
    "stop": 32.38,
    "target": 39.43,
    "signals": [
-    "小时MA5>MA20",
-    "小时MACD多头"
+    "小时MA5>MA20"
    ],
-   "volRatio": 0.79,
+   "volRatio": 0.8,
    "warn": []
   },
   {
@@ -123,16 +123,13 @@
    "code": "603198",
    "name": "迎驾贡酒",
    "sector": "白酒Ⅲ",
-   "price": 46.6,
+   "price": 45.07,
    "prevClose": 46.6,
-   "chg": 0.0,
+   "chg": -0.0328,
    "stop": 42.22,
    "target": 53.17,
-   "signals": [
-    "小时MA5>MA20",
-    "MACD小时死叉"
-   ],
-   "volRatio": 1.13,
+   "signals": [],
+   "volRatio": 0.68,
    "warn": []
   }
  ],
@@ -140,22 +137,25 @@
   {
    "secid": "1.000001",
    "name": "上证指数",
-   "price": 3639.59,
-   "chg": 0.0,
-   "signals": []
+   "price": 3635.07,
+   "chg": -0.0012,
+   "signals": [
+    "小时MA5>MA20",
+    "小时金叉"
+   ]
   },
   {
    "secid": "0.399001",
    "name": "深证成指",
-   "price": 10768.18,
-   "chg": 0.0,
+   "price": 10667.45,
+   "chg": -0.0094,
    "signals": []
   },
   {
    "secid": "0.399006",
    "name": "创业板指",
-   "price": 2335.84,
-   "chg": 0.0,
+   "price": 2304.29,
+   "chg": -0.0135,
    "signals": []
   }
  ],
