@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-10 06:46",
+ "ts": "2026-12-11 00:44",
  "phase": "盘前",
  "picks": [
   {
@@ -7,8 +7,8 @@
    "code": "002304",
    "name": "洋河股份",
    "sector": "白酒Ⅲ",
-   "price": 37.34,
-   "prevClose": 37.34,
+   "price": 38.87,
+   "prevClose": 38.87,
    "chg": 0.0,
    "stop": 35.2,
    "target": 40.55,
@@ -16,7 +16,7 @@
     "小时MA5>MA20",
     "小时MACD多头"
    ],
-   "volRatio": 0.62,
+   "volRatio": 1.25,
    "warn": []
   },
   {
@@ -24,16 +24,16 @@
    "code": "002507",
    "name": "涪陵榨菜",
    "sector": "调味发酵品Ⅲ",
-   "price": 11.76,
-   "prevClose": 11.76,
+   "price": 12.18,
+   "prevClose": 12.18,
    "chg": 0.0,
    "stop": 11.21,
    "target": 12.58,
    "signals": [
     "小时MA5>MA20",
-    "MACD小时死叉"
+    "小时MACD多头"
    ],
-   "volRatio": 0.6,
+   "volRatio": 1.17,
    "warn": []
   },
   {
@@ -41,8 +41,8 @@
    "code": "000858",
    "name": "五 粮 液",
    "sector": "白酒Ⅲ",
-   "price": 77.0,
-   "prevClose": 77.0,
+   "price": 79.24,
+   "prevClose": 79.24,
    "chg": 0.0,
    "stop": 73.61,
    "target": 82.09,
@@ -50,7 +50,7 @@
     "小时MA5>MA20",
     "小时MACD多头"
    ],
-   "volRatio": 0.6,
+   "volRatio": 0.87,
    "warn": []
   },
   {
@@ -58,15 +58,15 @@
    "code": "603369",
    "name": "今世缘",
    "sector": "白酒Ⅲ",
-   "price": 34.26,
-   "prevClose": 34.26,
+   "price": 34.51,
+   "prevClose": 34.51,
    "chg": 0.0,
    "stop": 31.34,
    "target": 38.64,
    "signals": [
     "小时MA5>MA20"
    ],
-   "volRatio": 0.8,
+   "volRatio": 1.22,
    "warn": []
   },
   {
@@ -74,13 +74,16 @@
    "code": "603198",
    "name": "迎驾贡酒",
    "sector": "白酒Ⅲ",
-   "price": 45.07,
-   "prevClose": 45.07,
+   "price": 46.72,
+   "prevClose": 46.72,
    "chg": 0.0,
    "stop": 40.62,
    "target": 51.75,
-   "signals": [],
-   "volRatio": 0.68,
+   "signals": [
+    "小时MA5>MA20",
+    "小时金叉"
+   ],
+   "volRatio": 0.5,
    "warn": []
   }
  ],
@@ -88,26 +91,33 @@
   {
    "secid": "1.000001",
    "name": "上证指数",
-   "price": 3635.07,
+   "price": 3652.71,
    "chg": 0.0,
    "signals": [
     "小时MA5>MA20",
-    "小时金叉"
+    "小时MACD多头"
    ]
   },
   {
    "secid": "0.399001",
    "name": "深证成指",
-   "price": 10667.45,
+   "price": 10795.1,
    "chg": 0.0,
-   "signals": []
+   "signals": [
+    "小时MA5>MA20",
+    "小时MACD多头"
+   ]
   },
   {
    "secid": "0.399006",
    "name": "创业板指",
-   "price": 2304.29,
+   "price": 2339.31,
    "chg": 0.0,
-   "signals": []
+   "signals": [
+    "小时MA5>MA20",
+    "小时金叉",
+    "小时MACD多头"
+   ]
   }
  ],
  "note": "盘中数据基于60分钟K线, 仅供参考; 最终信号以收盘后日线定稿为准"
