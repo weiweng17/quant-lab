@@ -1,19 +1,19 @@
 {
- "ts": "2026-12-16 11:09",
- "phase": "午间休市",
+ "ts": "2026-12-16 21:23",
+ "phase": "收盘定稿",
  "picks": [
   {
    "secid": "0.000858",
    "code": "000858",
    "name": "五 粮 液",
    "sector": "白酒Ⅲ",
-   "price": 76.55,
+   "price": 76.6,
    "prevClose": 77.91,
-   "chg": -0.0175,
+   "chg": -0.0168,
    "stop": 72.69,
    "target": 82.37,
    "signals": [],
-   "volRatio": 0.35,
+   "volRatio": 0.41,
    "warn": []
   },
   {
@@ -21,15 +21,13 @@
    "code": "600305",
    "name": "恒顺醋业",
    "sector": "调味发酵品Ⅲ",
-   "price": 6.87,
+   "price": 6.85,
    "prevClose": 6.99,
-   "chg": -0.0172,
+   "chg": -0.02,
    "stop": 6.48,
    "target": 7.43,
-   "signals": [
-    "小时MA5>MA20"
-   ],
-   "volRatio": 0.28,
+   "signals": [],
+   "volRatio": 0.66,
    "warn": []
   },
   {
@@ -37,15 +35,15 @@
    "code": "600298",
    "name": "安琪酵母",
    "sector": "调味发酵品Ⅲ",
-   "price": 38.8,
+   "price": 39.05,
    "prevClose": 39.25,
-   "chg": -0.0115,
+   "chg": -0.0051,
    "stop": 36.27,
    "target": 42.89,
    "signals": [
-    "小时MA5>MA20"
+    "小时死叉"
    ],
-   "volRatio": 0.4,
+   "volRatio": 0.68,
    "warn": []
   },
   {
@@ -53,15 +51,13 @@
    "code": "603027",
    "name": "千禾味业",
    "sector": "调味发酵品Ⅲ",
-   "price": 7.44,
+   "price": 7.39,
    "prevClose": 7.62,
-   "chg": -0.0236,
+   "chg": -0.0302,
    "stop": 6.91,
    "target": 8.26,
-   "signals": [
-    "小时死叉"
-   ],
-   "volRatio": 0.23,
+   "signals": [],
+   "volRatio": 0.53,
    "warn": []
   },
   {
@@ -69,15 +65,13 @@
    "code": "002507",
    "name": "涪陵榨菜",
    "sector": "调味发酵品Ⅲ",
-   "price": 12.26,
+   "price": 12.25,
    "prevClose": 12.42,
-   "chg": -0.0129,
+   "chg": -0.0137,
    "stop": 11.6,
    "target": 13.27,
-   "signals": [
-    "小时MA5>MA20"
-   ],
-   "volRatio": 0.36,
+   "signals": [],
+   "volRatio": 0.51,
    "warn": []
   },
   {
@@ -85,13 +79,13 @@
    "code": "600809",
    "name": "山西汾酒",
    "sector": "白酒Ⅲ",
-   "price": 145.22,
+   "price": 148.2,
    "prevClose": 150.48,
-   "chg": -0.035,
+   "chg": -0.0152,
    "stop": 130.22,
    "target": 167.74,
    "signals": [],
-   "volRatio": 0.48,
+   "volRatio": 0.53,
    "warn": []
   },
   {
@@ -99,15 +93,15 @@
    "code": "002304",
    "name": "洋河股份",
    "sector": "白酒Ⅲ",
-   "price": 39.03,
+   "price": 39.3,
    "prevClose": 39.95,
-   "chg": -0.023,
+   "chg": -0.0163,
    "stop": 36.38,
    "target": 43.05,
    "signals": [
     "小时MA5>MA20"
    ],
-   "volRatio": 0.57,
+   "volRatio": 0.46,
    "warn": []
   }
  ],
@@ -115,15 +109,15 @@
   {
    "secid": "1.000001",
    "name": "上证指数",
-   "price": 3628.1,
-   "chg": 0.0001,
+   "price": 3622.14,
+   "chg": -0.0015,
    "signals": []
   },
   {
    "secid": "0.399001",
    "name": "深证成指",
-   "price": 10821.34,
-   "chg": 0.0046,
+   "price": 10806.19,
+   "chg": 0.0032,
    "signals": [
     "小时MA5>MA20",
     "小时MACD多头"
@@ -132,11 +126,10 @@
   {
    "secid": "0.399006",
    "name": "创业板指",
-   "price": 2359.09,
+   "price": 2359.21,
    "chg": 0.0129,
    "signals": [
     "小时MA5>MA20",
-    "小时金叉",
     "小时MACD多头"
    ]
   }
