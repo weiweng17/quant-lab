@@ -1,35 +1,7 @@
 {
- "ts": "2026-12-18 16:01",
+ "ts": "2026-12-18 22:20",
  "phase": "收盘定稿",
  "picks": [
-  {
-   "secid": "0.002304",
-   "code": "002304",
-   "name": "洋河股份",
-   "sector": "白酒Ⅲ",
-   "price": 39.85,
-   "prevClose": 39.38,
-   "chg": 0.0119,
-   "stop": 36.67,
-   "target": 43.45,
-   "signals": [],
-   "volRatio": 1.09,
-   "warn": []
-  },
-  {
-   "secid": "1.600305",
-   "code": "600305",
-   "name": "恒顺醋业",
-   "sector": "调味发酵品Ⅲ",
-   "price": 6.78,
-   "prevClose": 6.8,
-   "chg": -0.0029,
-   "stop": 6.43,
-   "target": 7.36,
-   "signals": [],
-   "volRatio": 0.56,
-   "warn": []
-  },
   {
    "secid": "0.002881",
    "code": "002881",
@@ -38,8 +10,8 @@
    "price": 40.13,
    "prevClose": 43.05,
    "chg": -0.0678,
-   "stop": 38.05,
-   "target": 50.55,
+   "stop": 35.29,
+   "target": 47.39,
    "signals": [
     "小时MA5>MA20",
     "MACD小时死叉"
@@ -55,41 +27,13 @@
    "price": 19.57,
    "prevClose": 21.25,
    "chg": -0.0791,
-   "stop": 18.66,
-   "target": 25.13,
+   "stop": 16.86,
+   "target": 23.64,
    "signals": [
     "小时MA5>MA20",
     "小时MACD多头"
    ],
    "volRatio": 1.04,
-   "warn": []
-  },
-  {
-   "secid": "0.002507",
-   "code": "002507",
-   "name": "涪陵榨菜",
-   "sector": "调味发酵品Ⅲ",
-   "price": 12.2,
-   "prevClose": 12.14,
-   "chg": 0.0049,
-   "stop": 11.47,
-   "target": 13.14,
-   "signals": [],
-   "volRatio": 0.58,
-   "warn": []
-  },
-  {
-   "secid": "1.600872",
-   "code": "600872",
-   "name": "中炬高新",
-   "sector": "调味发酵品Ⅲ",
-   "price": 20.08,
-   "prevClose": 20.08,
-   "chg": 0.0,
-   "stop": 18.84,
-   "target": 21.94,
-   "signals": [],
-   "volRatio": 0.68,
    "warn": []
   }
  ],
