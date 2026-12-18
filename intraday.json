@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-17 22:38",
+ "ts": "2026-12-18 16:01",
  "phase": "收盘定稿",
  "picks": [
   {
@@ -7,15 +7,13 @@
    "code": "002304",
    "name": "洋河股份",
    "sector": "白酒Ⅲ",
-   "price": 39.38,
-   "prevClose": 39.3,
-   "chg": 0.002,
+   "price": 39.85,
+   "prevClose": 39.38,
+   "chg": 0.0119,
    "stop": 36.67,
    "target": 43.45,
-   "signals": [
-    "小时MA5>MA20"
-   ],
-   "volRatio": 0.53,
+   "signals": [],
+   "volRatio": 1.09,
    "warn": []
   },
   {
@@ -23,13 +21,13 @@
    "code": "600305",
    "name": "恒顺醋业",
    "sector": "调味发酵品Ⅲ",
-   "price": 6.8,
-   "prevClose": 6.85,
-   "chg": -0.0073,
+   "price": 6.78,
+   "prevClose": 6.8,
+   "chg": -0.0029,
    "stop": 6.43,
    "target": 7.36,
    "signals": [],
-   "volRatio": 0.69,
+   "volRatio": 0.56,
    "warn": []
   },
   {
@@ -37,16 +35,16 @@
    "code": "002881",
    "name": "美格智能",
    "sector": "通信终端及配件",
-   "price": 43.05,
-   "prevClose": 39.14,
-   "chg": 0.0999,
+   "price": 40.13,
+   "prevClose": 43.05,
+   "chg": -0.0678,
    "stop": 38.05,
    "target": 50.55,
    "signals": [
     "小时MA5>MA20",
-    "小时MACD多头"
+    "MACD小时死叉"
    ],
-   "volRatio": 0.13,
+   "volRatio": 1.21,
    "warn": []
   },
   {
@@ -54,16 +52,16 @@
    "code": "300638",
    "name": "广和通",
    "sector": "通信终端及配件",
-   "price": 21.25,
-   "prevClose": 17.71,
-   "chg": 0.1999,
+   "price": 19.57,
+   "prevClose": 21.25,
+   "chg": -0.0791,
    "stop": 18.66,
    "target": 25.13,
    "signals": [
     "小时MA5>MA20",
     "小时MACD多头"
    ],
-   "volRatio": 0.14,
+   "volRatio": 1.04,
    "warn": []
   },
   {
@@ -71,13 +69,13 @@
    "code": "002507",
    "name": "涪陵榨菜",
    "sector": "调味发酵品Ⅲ",
-   "price": 12.14,
-   "prevClose": 12.25,
-   "chg": -0.009,
+   "price": 12.2,
+   "prevClose": 12.14,
+   "chg": 0.0049,
    "stop": 11.47,
    "target": 13.14,
    "signals": [],
-   "volRatio": 0.38,
+   "volRatio": 0.58,
    "warn": []
   },
   {
@@ -86,12 +84,12 @@
    "name": "中炬高新",
    "sector": "调味发酵品Ⅲ",
    "price": 20.08,
-   "prevClose": 20.39,
-   "chg": -0.0152,
+   "prevClose": 20.08,
+   "chg": 0.0,
    "stop": 18.84,
    "target": 21.94,
    "signals": [],
-   "volRatio": 1.03,
+   "volRatio": 0.68,
    "warn": []
   }
  ],
@@ -99,25 +97,24 @@
   {
    "secid": "1.000001",
    "name": "上证指数",
-   "price": 3616.04,
-   "chg": -0.0017,
+   "price": 3619.74,
+   "chg": 0.001,
    "signals": []
   },
   {
    "secid": "0.399001",
    "name": "深证成指",
-   "price": 10813.23,
-   "chg": 0.0007,
+   "price": 10722.55,
+   "chg": -0.0084,
    "signals": [
-    "小时MA5>MA20",
-    "小时MACD多头"
+    "小时死叉"
    ]
   },
   {
    "secid": "0.399006",
    "name": "创业板指",
-   "price": 2366.47,
-   "chg": 0.0031,
+   "price": 2338.39,
+   "chg": -0.0119,
    "signals": [
     "小时MA5>MA20",
     "小时MACD多头"
