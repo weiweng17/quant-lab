@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-18 22:20",
+ "ts": "2026-12-21 16:44",
  "phase": "收盘定稿",
  "picks": [
   {
@@ -7,16 +7,15 @@
    "code": "002881",
    "name": "美格智能",
    "sector": "通信终端及配件",
-   "price": 40.13,
-   "prevClose": 43.05,
-   "chg": -0.0678,
+   "price": 40.96,
+   "prevClose": 40.13,
+   "chg": 0.0207,
    "stop": 35.29,
    "target": 47.39,
    "signals": [
-    "小时MA5>MA20",
-    "MACD小时死叉"
+    "小时MA5>MA20"
    ],
-   "volRatio": 1.21,
+   "volRatio": 0.88,
    "warn": []
   },
   {
@@ -24,16 +23,16 @@
    "code": "300638",
    "name": "广和通",
    "sector": "通信终端及配件",
-   "price": 19.57,
-   "prevClose": 21.25,
-   "chg": -0.0791,
+   "price": 19.92,
+   "prevClose": 19.57,
+   "chg": 0.0179,
    "stop": 16.86,
    "target": 23.64,
    "signals": [
     "小时MA5>MA20",
-    "小时MACD多头"
+    "MACD小时死叉"
    ],
-   "volRatio": 1.04,
+   "volRatio": 0.66,
    "warn": []
   }
  ],
@@ -41,24 +40,30 @@
   {
    "secid": "1.000001",
    "name": "上证指数",
-   "price": 3619.74,
-   "chg": 0.001,
-   "signals": []
+   "price": 3624.26,
+   "chg": 0.0012,
+   "signals": [
+    "小时MA5>MA20",
+    "小时金叉",
+    "小时MACD多头"
+   ]
   },
   {
    "secid": "0.399001",
    "name": "深证成指",
-   "price": 10722.55,
-   "chg": -0.0084,
+   "price": 10833.03,
+   "chg": 0.0103,
    "signals": [
-    "小时死叉"
+    "小时MA5>MA20",
+    "小时金叉",
+    "小时MACD多头"
    ]
   },
   {
    "secid": "0.399006",
    "name": "创业板指",
-   "price": 2338.39,
-   "chg": -0.0119,
+   "price": 2365.32,
+   "chg": 0.0115,
    "signals": [
     "小时MA5>MA20",
     "小时MACD多头"
