@@ -1,6 +1,6 @@
 {
- "ts": "2026-12-21 16:44",
- "phase": "收盘定稿",
+ "ts": "2026-12-22 01:09",
+ "phase": "盘前",
  "picks": [
   {
    "secid": "0.002881",
@@ -8,10 +8,10 @@
    "name": "美格智能",
    "sector": "通信终端及配件",
    "price": 40.96,
-   "prevClose": 40.13,
-   "chg": 0.0207,
-   "stop": 35.29,
-   "target": 47.39,
+   "prevClose": 40.96,
+   "chg": 0.0,
+   "stop": 36.24,
+   "target": 48.04,
    "signals": [
     "小时MA5>MA20"
    ],
@@ -24,15 +24,32 @@
    "name": "广和通",
    "sector": "通信终端及配件",
    "price": 19.92,
-   "prevClose": 19.57,
-   "chg": 0.0179,
-   "stop": 16.86,
-   "target": 23.64,
+   "prevClose": 19.92,
+   "chg": 0.0,
+   "stop": 17.23,
+   "target": 23.96,
    "signals": [
     "小时MA5>MA20",
     "MACD小时死叉"
    ],
    "volRatio": 0.66,
+   "warn": []
+  },
+  {
+   "secid": "0.300628",
+   "code": "300628",
+   "name": "亿联网络",
+   "sector": "通信终端及配件",
+   "price": 44.8,
+   "prevClose": 44.8,
+   "chg": 0.0,
+   "stop": 41.51,
+   "target": 49.73,
+   "signals": [
+    "小时MA5>MA20",
+    "小时MACD多头"
+   ],
+   "volRatio": 0.79,
    "warn": []
   }
  ],
@@ -41,7 +58,7 @@
    "secid": "1.000001",
    "name": "上证指数",
    "price": 3624.26,
-   "chg": 0.0012,
+   "chg": 0.0,
    "signals": [
     "小时MA5>MA20",
     "小时金叉",
@@ -52,7 +69,7 @@
    "secid": "0.399001",
    "name": "深证成指",
    "price": 10833.03,
-   "chg": 0.0103,
+   "chg": 0.0,
    "signals": [
     "小时MA5>MA20",
     "小时金叉",
@@ -63,7 +80,7 @@
    "secid": "0.399006",
    "name": "创业板指",
    "price": 2365.32,
-   "chg": 0.0115,
+   "chg": 0.0,
    "signals": [
     "小时MA5>MA20",
     "小时MACD多头"
